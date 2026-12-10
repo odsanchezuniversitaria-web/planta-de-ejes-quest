@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#182423">
+  <title>Taller de ejes · Planta XR</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23efad50'/%3E%3Cpath d='M20 7l12 7v13l-12 7-12-7V14z' fill='%23252c29'/%3E%3Ccircle cx='20' cy='20' r='6' fill='%23efad50'/%3E%3C/svg%3E">
+  <script type="module" crossorigin src="./assets/index-CoaO58E_.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CAmzO5wO.css">
+</head>
+<body>
+  <header><div class="bar">
+    <a class="brand" href="./" aria-label="Planta XR, inicio"><span class="brand-icon" data-icon="nut"></span>Planta<span class="brand-xr">XR</span></a>
+    <nav aria-label="Navegación principal"><a class="here" href="#recorrido">Recorrido</a><a href="./simulacion.html">Simulación original <span data-icon="external"></span></a></nav>
+    <button id="sound" class="sound" aria-pressed="false"><span data-icon="volume-off"></span><span>Sonido</span></button>
+  </div></header>
+  <main id="recorrido">
+    <section class="intro">
+      <div><div class="eyebrow"><i></i> SIMULACIÓN INDUSTRIAL</div>
+        <h1>Taller de ejes<span>.</span></h1>
+        <p>Explora la planta de fabricación de ejes para bicitaxi.</p>
+      </div>
+      <div class="launch"><button class="primary" id="vr" disabled><span data-icon="headset"></span> Entrar en VR <span data-icon="arrow"></span></button>
+        <span id="vr-caption">Meta Quest · WebXR</span></div>
+    </section>
+    <div class="workshop">
+      <section class="view-card" aria-label="Visor tridimensional">
+        <div class="view" id="viewport">
+          <div class="view-tag"><span class="live"></span> VISOR 3D</div>
+          <button id="expand" class="expand" title="Pantalla completa" aria-label="Pantalla completa" data-icon="expand"></button>
+          <div id="loading" class="loading">Cargando el taller…</div>
+          <div class="view-tools"><div class="views" aria-label="Modo de cámara">
+            <button id="overview" aria-pressed="true"><span data-icon="cube"></span> Vista general</button>
+            <button id="walk" aria-pressed="false"><span data-icon="walk"></span> A pie</button>
+          </div></div>
+          <div class="dpad" id="dpad" hidden><button aria-label="Avanzar" data-dir="KeyW">▲</button><div><button aria-label="Izquierda" data-dir="KeyA">◀</button><button aria-label="Retroceder" data-dir="KeyS">▼</button><button aria-label="Derecha" data-dir="KeyD">▶</button></div></div>
+          <div class="inspection" id="inspection" hidden><button id="close-info" aria-label="Cerrar ficha" data-icon="close"></button><div class="eyebrow">FICHA DE LA PIEZA</div><strong id="info-title"></strong><p id="info-text"></p></div>
+        </div>
+        <div class="view-foot"><span class="view-name"><span data-icon="layers"></span> Primer piso</span><span class="hint" id="hint">Arrastra para girar · Rueda para acercar</span></div>
+      </section>
+      <aside class="stations"><div class="side-title"><div class="eyebrow">RECORRIDO</div><div class="side-heading"><h2>Estaciones</h2><span>07</span></div></div>
+        <div id="station-list" aria-label="Visitar una estación"></div>
+        <div class="side-foot"><span data-icon="ruler"></span> Planta de 6 × 15 m</div>
+      </aside>
+    </div>
+    <section class="samples"><div class="section-line"><span class="section-icon" data-icon="shaft"></span><h2>Piezas para inspeccionar</h2><span class="rule"></span></div>
+      <div class="samples-grid" id="sample-list"></div>
+    </section>
+    <dialog id="guide"><button class="dialog-close" aria-label="Cerrar" data-icon="close"></button><div class="eyebrow">META QUEST</div><h2>Recorrido en VR</h2><p id="vr-message"></p>
+      <ul><li><b>Caminar.</b> Usa el stick izquierdo y gira con el derecho. También puedes caminar dentro de tu zona física.</li><li><b>Teletransporte.</b> Apunta al suelo con una mano o un mando y confirma con la pinza o el gatillo.</li><li><b>Inspeccionar.</b> Acerca la mano a una muestra, junta pulgar e índice y gira la muñeca. Con mandos, usa el botón lateral.</li></ul>
+      <button class="primary close-bottom">Entendido</button></dialog>
+    <noscript>Activa JavaScript para explorar el taller.</noscript>
+  </main>
+</body>
+</html>
