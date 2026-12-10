@@ -5,8 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Simulación planta de ejes para bicitaxi</title>
 <meta name="claude:search" content="Simulación 3D interactiva de una planta metalmecánica de 6 x 15 m que fabrica ejes para bicitaxi, con dos tornos, fresadora, prensa, esmeril, banco de inspección y siete operarios animados. Se le da Play, se cambia de escenario y se ven indicadores de producción, utilización, inventario en proceso y cuello de botella, al estilo de un modelo FlexSim. Incluye la guía paso a paso con código FlexScript para reconstruirlo en FlexSim y el guion de exposición.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Barlow;font-weight:400;src:url('./vendor/fuentes/barlow-latin-400-normal.woff2') format('woff2');font-display:swap}
+@font-face{font-family:Barlow;font-weight:500;src:url('./vendor/fuentes/barlow-latin-500-normal.woff2') format('woff2');font-display:swap}
+@font-face{font-family:Barlow;font-weight:600;src:url('./vendor/fuentes/barlow-latin-600-normal.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'Barlow Condensed';font-weight:600;src:url('./vendor/fuentes/barlow-condensed-latin-600-normal.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'Barlow Condensed';font-weight:700;src:url('./vendor/fuentes/barlow-condensed-latin-700-normal.woff2') format('woff2');font-display:swap}
+</style>
 <style>
 /* VOICE: técnico y claro, como el tablero de control de una planta y su manual de ingeniería.
    IDEA: la consola de un simulador de planta (FlexSim) – vista 3D + tablero de indicadores.
@@ -81,7 +86,7 @@ html{scroll-padding-top:72px}
     <button id="bFin">Ir al final de la jornada</button>
   </div>
 </header>
-<nav class="links scroll"><a href="#simulacion">Simulación</a><a href="#escenarios">Comparación de escenarios</a><a href="#diseno">Diseño técnico</a><a href="#tiempos">Tiempos</a><a href="#flexsim">Guía FlexSim</a><a href="#exposicion">Exposición</a></nav>
+<nav class="links scroll"><a href="./">← Recorrido VR</a><a href="#simulacion">Simulación</a><a href="#escenarios">Comparación de escenarios</a><a href="#diseno">Diseño técnico</a><a href="#tiempos">Tiempos</a><a href="#flexsim">Guía FlexSim</a><a href="#exposicion">Exposición</a></nav>
 
 <section class="sim" id="simulacion">
   <div id="vista">
