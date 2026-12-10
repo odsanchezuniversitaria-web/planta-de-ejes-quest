@@ -1,0 +1,8 @@
+Factory Yard
+Fotografía HDRI panorámica de Sergej Majboroda, distribuida por Poly Haven.
+Licencia CC0 1.0 Universal.
+https://polyhaven.com/a/factory_yard
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Recurso local: environment/factory_yard_2k.hdr (Unity: Resources/FactoryYard.hdr).
+
